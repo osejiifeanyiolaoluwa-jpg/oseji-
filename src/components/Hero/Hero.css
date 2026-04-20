@@ -1,0 +1,12 @@
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background:beige;
+}
+
+.hero button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: aliceblue;
+  border: 1px solid #333;
+}
